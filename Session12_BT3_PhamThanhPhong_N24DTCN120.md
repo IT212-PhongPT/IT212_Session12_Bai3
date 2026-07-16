@@ -503,5 +503,3 @@ flowchart LR
 ---
 
 ## FILE 03 — Ảnh chụp màn hình quá trình ép AI sửa code/thêm tính năng
-
-*Phần này cần ảnh chụp màn hình thực tế quá trình chỉnh sửa qua lại với Antigravity (ví dụ: yêu cầu AI thêm custom validation citizenId, sửa lại exception handler...) — mình chưa có ảnh nào trong cuộc trò chuyện này để đính kèm. Bạn upload ảnh chụp màn hình thực tế của bạn vào đây để hoàn thiện File 03 khi nộp bài.*
